@@ -1,8 +1,8 @@
 name: Refresh Calendar
 
 on:
-  schedule:
-    - cron: "0 5 * * *" # Runs every day at 6 AM CET (7 AM CEST)
+  #schedule:
+  #  - cron: "0 5 * * *" # Runs every day at 6 AM CET (7 AM CEST)
   workflow_dispatch: # Allows manual triggering
   push:
     branches:
